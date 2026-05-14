@@ -114,16 +114,18 @@ const AIProject = () => {
               </div>
             </div>
 
-            <div className="grid gap-3 sm:grid-cols-3">
+            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="rounded-2xl border border-white/10 bg-black/30 px-4 py-4"
+                  className="min-w-0 rounded-2xl border border-white/10 bg-black/30 px-4 py-4"
                 >
                   <p className="text-xs uppercase tracking-[0.22em] text-gray-500">
                     {stat.label}
                   </p>
-                  <p className="mt-2 font-medium text-white">{stat.value}</p>
+                  <p className="mt-2 break-words text-base font-medium leading-snug text-white">
+                    {stat.value}
+                  </p>
                 </div>
               ))}
             </div>

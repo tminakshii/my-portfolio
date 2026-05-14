@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Sparkles, Zap } from "lucide-react";
+import myImage from "../assets/myImage.png";
 
 const metrics = [
   { label: "Apps Built", value: "5+" },
@@ -125,6 +126,31 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative z-10 max-w-4xl"
       >
+        <motion.div
+          className="relative mx-auto mb-8 h-40 w-40 md:h-52 md:w-52"
+          initial={{ opacity: 0, scale: 0.88, y: 18 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+        >
+          <motion.div
+            className="absolute -inset-3 rounded-full bg-gradient-to-tr from-purple-500/45 via-cyan-300/20 to-fuchsia-400/45 blur-xl"
+            animate={{ rotate: [0, 10, 0], opacity: [0.65, 0.9, 0.65] }}
+            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+          />
+          <motion.div
+            className="relative h-full w-full overflow-hidden rounded-full border border-white/20 bg-white/10 p-1 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur"
+            whileHover={{ scale: 1.03, rotate: 1.2 }}
+            transition={{ type: "spring", stiffness: 220, damping: 18 }}
+          >
+            <img
+              src={myImage}
+              alt="Minakshi Tiwari"
+              className="h-full w-full rounded-full object-cover object-[center_28%]"
+            />
+          </motion.div>
+          <div className="absolute bottom-3 right-1 h-5 w-5 rounded-full border-2 border-black bg-emerald-400 shadow-[0_0_22px_rgba(52,211,153,0.8)] md:bottom-5 md:right-3" />
+        </motion.div>
+
         <motion.div
           className="mb-6 inline-flex items-center gap-2 rounded-full border border-purple-400/30 bg-white/5 px-4 py-2 text-sm text-purple-200 shadow-[0_0_30px_rgba(168,85,247,0.12)] backdrop-blur-sm"
           initial={{ opacity: 0, scale: 0.9 }}

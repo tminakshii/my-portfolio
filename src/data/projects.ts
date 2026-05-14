@@ -8,6 +8,8 @@ export const projects = [
       "Handled QSR, fine dine, and grocery workflows",
       "Implemented table management and order lifecycle",
       "Integrated KDS & ODS for real-time order tracking",
+      "Built real-time notifications for order updates(order received, waiter request, table ping, etc.)",
+      "Handled Wi-Fi bill printing for grocery and restaurant modules, including KOT (Kitchen Order Ticket) management for restaurants, with support for concurrent printing from multiple waiters using a single Wi-Fi printer.",
       "Managed complex state and real-time updates",
     ],
   },

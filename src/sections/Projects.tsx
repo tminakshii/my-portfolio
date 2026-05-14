@@ -92,9 +92,9 @@ onClick={() => setSelectedProject(project)}
         <div className="space-y-3 mb-5">
           {selectedProject.details?.map((item: string, i: number) => (
             <div key={i} className="flex items-start gap-3 text-sm text-gray-300">
- <span className="w-2 h-2 bg-purple-500 rounded-full mt-2"></span>
-  <span>{item}</span>
-</div>
+              <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-purple-500"></span>
+              <span>{item}</span>
+            </div>
           ))}
         </div>
 
